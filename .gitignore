@@ -1,0 +1,12 @@
+node_modules/
+*.tgz
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.env
+.env.*
+agy-tui-conversations.json
+agy-tui-snapshots/
+.DS_Store
